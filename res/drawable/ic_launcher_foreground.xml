@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M54,31A25,25 0,1 1,54 81A25,25 0,1 1,54 31z" />
+
+    <!-- Elevated Crisp White Disc -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,29A25,25 0,1 1,54 79A25,25 0,1 1,54 29z" />
+
+    <!-- Soft Pastel Inner Ring -->
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M54,34A20,20 0,1 1,54 74A20,20 0,1 1,54 34z" />
+
+    <!-- Beamed Music Note Stem & Top Beam -->
+    <path
+        android:fillColor="#FF1B3FA8"
+        android:pathData="M48,42.5L65,38.5c1.3,-0.3 2.5,0.7 2.5,2v4.8L48,49.3V42.5z" />
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M48,42.5h4v20.5h-4z M63.5,39.5h4v19.5h-4z" />
+
+    <!-- Left Notehead (primary indigo) -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M45.5,58.5A6.2,5.2 0,1 1,45.5 68.9A6.2,5.2 0,1 1,45.5 58.5z" />
+
+    <!-- Right Notehead (bright highlight) -->
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M61,54.5A6.2,5.2 0,1 1,61 64.9A6.2,5.2 0,1 1,61 54.5z" />
+</vector>

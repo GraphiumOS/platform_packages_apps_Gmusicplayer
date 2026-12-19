@@ -1,0 +1,80 @@
+// GraphiumOS Gmusicplayer (com.graphium.musicplayer), built from source.
+// Expressive Material 3 music player inspired by PixelPlayerOSS (GPL-3.0),
+// styled with the GraphiumOS palette and powered by Media3 (ExoPlayer + MediaSession).
+// Included by vendor/graphium/config/common.mk.
+
+package {
+    default_applicable_licenses: ["packages_apps_Gmusicplayer_license"],
+}
+
+license {
+    name: "packages_apps_Gmusicplayer_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-GPL-3.0-only",
+        "SPDX-license-identifier-OFL-1.1",
+    ],
+    license_text: [
+        "LICENSE",
+        "OFL-1.1.txt",
+    ],
+}
+
+android_app {
+    name: "Gmusicplayer",
+    srcs: [
+        "src/**/*.kt",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    sdk_version: "current",
+    min_sdk_version: "33",
+    target_sdk_version: "36",
+    product_specific: true,
+
+    overrides: [
+        "Music",
+    ],
+
+    kotlin_plugins: ["kotlin-serialize-compiler-plugin"],
+    kotlincflags: [
+        "-opt-in=androidx.media3.common.util.UnstableApi",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+
+    static_libs: [
+        "androidx.activity_activity-compose",
+        "androidx.activity_activity-ktx",
+        "androidx.appcompat_appcompat",
+        "androidx.compose.animation_animation",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-graphics",
+        "androidx.compose.ui_ui-tooling-preview",
+        "androidx.core_core-ktx",
+        "androidx.datastore_datastore-core",
+        "androidx.datastore_datastore-preferences",
+        "androidx.graphics_graphics-shapes",
+        "androidx.lifecycle_lifecycle-runtime-compose",
+        "androidx.lifecycle_lifecycle-runtime-ktx",
+        "androidx.lifecycle_lifecycle-viewmodel-compose",
+        "androidx.navigation_navigation-compose",
+        "androidx.palette_palette",
+        "com.google.android.material_material",
+        "graphium-media3-session",
+        "kotlinx-coroutines-android",
+        "kotlinx_serialization_json",
+    ],
+}

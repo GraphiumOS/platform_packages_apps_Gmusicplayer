@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Music</string>
+    <string name="app_full_name">Graphium Music</string>
+    <string name="widget_name">Graphium Music</string>
+    <string name="widget_no_track">Nothing playing</string>
+    <string name="widget_tap_to_play">Tap to open Graphium Music</string>
+    <string name="notification_channel_name">Music Playback</string>
+    <string name="notification_channel_description">Media controls for active audio playback</string>
+</resources>
